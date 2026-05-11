@@ -1,0 +1,35 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (too large for git)
+models/*.pt
+api/models/*.pt
+configs/*.pt
+
+# Datasets (raw and preprocessed)
+dataset/
+dataset_imagefolder/
+dataset_imagefolder.zip
+*.zip
+
+# Generated submission artefacts (derived from the .md source)
+Falantir_Project_Report.docx
+Falantir_Project_Slides.pptx
+
+# Temp
+*.log
+Samples/inputs/*
+Samples/outputs/*
+output*.avi
