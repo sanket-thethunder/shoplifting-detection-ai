@@ -341,6 +341,4 @@ VITE_APP_VERSION=2.1.0
 - Backend: [falantir-backend](https://github.com/vivekkk004/falantir-backend)
 - Frontend: [Falantir-frontend](https://github.com/vivekkk004/Falantir-frontend)
 
-## License
 
-Add a license before publishing this project publicly.
